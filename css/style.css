@@ -99,7 +99,7 @@ img {
   margin: 0;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 940px) {
   .site-logo .site-motto {
     display: none;
   }
@@ -121,6 +121,15 @@ img {
 .nav-link:hover,
 .nav-link.active {
   color: var(--color-text);
+}
+
+@media (max-width: 540px) {
+  :root { --header-height: 60px; }
+  .header-inner { padding: 0 16px; }
+  .site-logo { font-size: 1.05rem; gap: 7px; }
+  .site-logo img { width: 30px; height: 30px; }
+  .site-nav { gap: clamp(9px, 3.5vw, 18px); }
+  .nav-link { font-size: .75rem; }
 }
 
 /* ===== Main Content ===== */
@@ -168,6 +177,17 @@ img {
   color: var(--color-text);
   line-height: 1.8;
   margin-bottom: 24px;
+}
+
+.hero-photography {
+  margin-top: 12px;
+}
+
+.hero-photography a {
+  color: var(--color-primary);
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .hero-social {

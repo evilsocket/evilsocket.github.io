@@ -1,3 +1,19 @@
+# Photography only. Applies to every photo page and both WebP sizes.
+User-agent: __usage_ai-training
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: PerplexityBot
+User-agent: Bytespider
+User-agent: Amazonbot
+Disallow: /photos/
+Disallow: /images/photos/
+
 User-agent: *
 Allow: /
 
